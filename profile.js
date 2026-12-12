@@ -17,4 +17,3 @@ console.log(`--- Data Types ---`);
 console.log(`firstName: ${typeof firstName}`);
 console.log(`currentAge: ${typeof currentAge}`);
 console.log(`isLearningFrontEnd: ${typeof isLearningFrontEnd}`);
-console.log("dfdfd")
